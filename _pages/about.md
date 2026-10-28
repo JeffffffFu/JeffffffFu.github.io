@@ -29,6 +29,7 @@ Differential Privacy, Federated Learning, Privacy in GNNs, Machine Unlearning, P
 
 <div class="scrollable">
  <ul>
+ <li><strong>202610</strong>: &nbsp;🎉 One paper is accepted by IEEE BigData'26 </li>
 <li><strong>2026.09</strong>: &nbsp;🎉 One paper is accepted by NeurIPS'26 </li>
 <li><strong>2026.08</strong>: &nbsp;🎉 One paper is accepted by EMNLP'26 </li>
 <li><strong>2026.08</strong>: &nbsp;🎉 Selected for a "Noteworthy Reviewer Recognition" for USENIX Security 2026 Artifact Evaluation</li>
@@ -57,7 +58,11 @@ Differential Privacy, Federated Learning, Privacy in GNNs, Machine Unlearning, P
 </div>
 
 # 📝 Publications 
-* <span style="display:inline-block;background-color:#1f3a93;color:white;padding:4px 8px;border-radius:6px;font-size:13px;font-weight:600;line-height:1.2;white space:nowrap;">NeurIPS'26</span>  SMI: Statistical Membership Inference for Reliable Unlearned Model Auditing \
+* <span style="display:inline-block;background-color:#1f3a93;color:white;padding:4px 8px;border-radius:6px;font-size:13px;font-weight:600;line-height:1.2;white space:nowrap;">BigData'26</span>  Revisiting Privacy Risks in Quantized Deep Neural Networks [[PDF](https://arxiv.org/abs/2610.37488)] \
+**Jie Fu**, Ren Li, Wendy Hui Wang  \
+**2026 IEEE International Conference on Big Data(BigData), 2026**
+
+* <span style="display:inline-block;background-color:#1f3a93;color:white;padding:4px 8px;border-radius:6px;font-size:13px;font-weight:600;line-height:1.2;white space:nowrap;">NeurIPS'26</span>  SMI: Statistical Membership Inference for Reliable Unlearned Model Auditing [[PDF](https://arxiv.org/abs/2602.01150)] \
 Jialong Sun, Zeming Wei, Jiaxuan Zou, Jiacheng Gong, Chengyang Dong, **Jie Fu**, Heng Xu, Jialong Li, Bo Liu  \
 **The Fortieth Annual Conference on Neural Information Processing Systems(NeurIPS), 2026**
 
