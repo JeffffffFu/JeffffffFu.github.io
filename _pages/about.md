@@ -29,7 +29,7 @@ Differential Privacy, Federated Learning, Privacy in GNNs, Machine Unlearning, P
 
 <div class="scrollable">
  <ul>
- <li><strong>202610</strong>: &nbsp;🎉 One paper is accepted by IEEE BigData'26 </li>
+ <li><strong>2026.10</strong>: &nbsp;🎉 One paper is accepted by IEEE BigData'26 </li>
 <li><strong>2026.09</strong>: &nbsp;🎉 One paper is accepted by NeurIPS'26 </li>
 <li><strong>2026.08</strong>: &nbsp;🎉 One paper is accepted by EMNLP'26 </li>
 <li><strong>2026.08</strong>: &nbsp;🎉 Selected for a "Noteworthy Reviewer Recognition" for USENIX Security 2026 Artifact Evaluation</li>
@@ -78,7 +78,7 @@ Zhiyu Sun, **Jie Fu (co-first author)**, Xinpeng Ling, Huifa Li, Zhili Chen\
 Shan Huang, Zhijing Ye, Jiamin Wang, Zhaorui Zhang, **Jie Fu**, Wendy Hui Wang, Sheng Di, Xiaodong Yu\
 **The 56th Annual IEEE/IFIP International Conference on Dependable Systems and Networks (DSN), 2026**
   
-* <span style="display:inline-block;background-color:#1f3a93;color:white;padding:4px 8px;border-radius:6px;font-size:13px;font-weight:600;line-height:1.2;white space:nowrap;">Euro S&amp;P'26</span>  Revisiting Privacy Leakage in Machine Unlearning: Membership Inference Beyond the Forgotten Set. [[PDF](https://arxiv.org/abs/2605.01129)]\
+* <span style="display:inline-block;background-color:#1f3a93;color:white;padding:4px 8px;border-radius:6px;font-size:13px;font-weight:600;line-height:1.2;white space:nowrap;">Euro S&amp;P'26</span>  Revisiting Privacy Leakage in Machine Unlearning: Membership Inference Beyond the Forgotten Set. [[PDF](https://ieeexplore.ieee.org/abstract/document/11624283?casa_token=gctQcmhkpWoAAAAA:IUkF-ISGiJ5f7zMZoM1pkErw6ocxxFg8OOKZ5-bMnjjbIX0_qXhBrINPeD9-YXTKG_aBvnkB__FAWA)]\
 **Jie Fu**, Nima Naderloui, Da Zhong, Yuan Hong, Wendy Hui Wang\
 **11th IEEE European Symposium on Security and Privacy (Euro S&amp;P), 2026 (Acceptance Rate: 50/460=11.7%)**
   
