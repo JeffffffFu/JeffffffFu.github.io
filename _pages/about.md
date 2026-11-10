@@ -66,7 +66,7 @@ Differential Privacy, Federated Learning, Privacy in GNNs, Machine Unlearning, P
 Jialong Sun, Zeming Wei, Jiaxuan Zou, Jiacheng Gong, Chengyang Dong, **Jie Fu**, Heng Xu, Jialong Li, Bo Liu  \
 **The Fortieth Annual Conference on Neural Information Processing Systems(NeurIPS), 2026**
 
-* <span style="display:inline-block;background-color:#1f3a93;color:white;padding:4px 8px;border-radius:6px;font-size:13px;font-weight:600;line-height:1.2;white space:nowrap;">EMNLP'26</span>  Towards Fine-grained and Robust Detection of Human–AI Co-authorship \
+* <span style="display:inline-block;background-color:#1f3a93;color:white;padding:4px 8px;border-radius:6px;font-size:13px;font-weight:600;line-height:1.2;white space:nowrap;">EMNLP'26</span>  Towards Fine-grained and Robust Detection of Human–AI Co-authorship [[PDF](https://aclanthology.org/2026.findings-emnlp.1365/)]\
 Ziruo Zhao, **Jie Fu**, Wendy Hui Wang, Zining Zhu \
 **The 2026 Conference on Empirical Methods in Natural Language Processing(EMNLP), 2026**
   
