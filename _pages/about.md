@@ -215,7 +215,7 @@ Conference Reviewer
 Out of research, I’m a huge sports enthusiast with a broad range of interests. I’m passionate about sports, especially tennis, soccer and snowboarding. I also engoy music, especially singing while accompanying myself on gituar or pinao.
 - Soccer, college team captain. 
 - Guitar, club guitar instructor of college.
-- Tennis, 3.5.
+- Tennis, 3.5+
 - Snowboarding (black)/ Skiing(blue).
 
 Other activities I engage in include piano, badminton, volleyball, pickle ball, swimming, squash, billiards, chinese chess, pork and so on.
@@ -234,6 +234,7 @@ I keep a record of the songs I hear each month that move me or that I find reall
 
  <div class="scrollable2">
  <ul>
+  <li><strong>2026.11</strong>:&nbsp;《香水》- 谢霆锋 </li> 
   <li><strong>2026.08</strong>:&nbsp;《颜色》- 汤令山 </li> 
   <li><strong>2026.07</strong>:&nbsp;《心碎双面胶》- 黄旭 </li> 
   <li><strong>2026.04</strong>:&nbsp;《Make you feel my love》- Adele </li> 
