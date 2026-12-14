@@ -29,6 +29,7 @@ Differential Privacy, Federated Learning, Privacy in GNNs, Machine Unlearning, P
 
 <div class="scrollable">
  <ul>
+  <li><strong>2026.12</strong>: &nbsp;🎉 One paper is accepted by TMC </li>  
  <li><strong>2026.10</strong>: &nbsp;🎉 One paper is accepted by IEEE BigData'26 </li>
 <li><strong>2026.09</strong>: &nbsp;🎉 One paper is accepted by NeurIPS'26 </li>
 <li><strong>2026.08</strong>: &nbsp;🎉 One paper is accepted by EMNLP'26 </li>
@@ -216,7 +217,7 @@ Out of research, I’m a huge sports enthusiast with a broad range of interests.
 - Soccer, college team captain. 
 - Guitar, club guitar instructor of college.
 - Tennis, 3.5+
-- Snowboarding (black)/ Skiing(blue).
+- Snowboarding, black.
 
 Other activities I engage in include piano, badminton, volleyball, pickle ball, swimming, squash, billiards, chinese chess, pork and so on.
 
